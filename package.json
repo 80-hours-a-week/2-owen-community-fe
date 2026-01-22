@@ -1,0 +1,14 @@
+{
+  "name": "community-fe",
+  "version": "1.0.0",
+  "description": "Frontend for community application",
+  "scripts": {
+    "build:css": "./build-css.sh",
+    "build:css:dev": "./build-css.sh dev",
+    "build:html": "./build-html.sh",
+    "build": "npm run build:html && npm run build:css"
+  },
+  "keywords": ["community", "frontend", "css"],
+  "author": "",
+  "license": "MIT"
+}
