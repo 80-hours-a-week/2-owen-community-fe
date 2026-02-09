@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>게시글 작성 - AWS AI School 2기</title>
+    <link rel="icon" type="image/png" href="../../assets/favicon.png">
     <link rel="stylesheet" href="../../css/common.css">
     <link rel="stylesheet" href="../../css/pages/make-post.css">
 </head>
@@ -13,7 +14,7 @@
             <a href="list.html" class="btn-back">&lt;</a>
             <h1 class="header-title">AWS AI School 2기</h1>
             <div class="profile-icon" id="header-profile-btn">
-                <img loading="lazy" loading="lazy" src="./assets/default-profile.png" alt="" id="header-profile-img">
+                <img loading="lazy" src="./assets/default-profile.png" alt="" id="header-profile-img">
                 <div class="profile-dropdown" id="profile-dropdown">
                     <a href="../profile/edit-profile.html">회원정보수정</a>
                     <a href="../profile/edit-password.html">비밀번호수정</a>
@@ -40,9 +41,11 @@
                     <label>이미지</label>
                     <div class="file-input-wrapper">
                         <label for="post-image" class="btn-file-select">파일 선택</label>
-                        <input type="file" id="post-image" name="image" accept="image/*">
-                        <span id="file-name-display">파일을 선택해주세요.</span>
+                        <input type="file" id="post-image" name="image" accept="image/*" multiple>
+                        <span id="file-count-display">최대 5장까지 선택 가능</span>
                     </div>
+                    <!-- 이미지 미리보기 -->
+                    <div id="image-preview-container" class="image-preview-container"></div>
                 </div>
 
                 <div class="form-footer">
